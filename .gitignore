@@ -1,0 +1,21 @@
+# Python / Jupyter / Env
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Data & local artifacts
+*.sqlite
+*.db
+
+# Ignore local model artifacts if you don't want to push them (comment out if you use LFS)
+# models/
+# *.joblib
